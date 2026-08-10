@@ -24,11 +24,6 @@
 <div align="center">
 
 ## 🎤 Final Presentation
-
-<a href="https://drive.google.com/file/d/1o15FvGw0SM4sw1xtfBisP32For41GpzL/view?usp=sharing">
-  <img src="assets/title.png" alt="Real-Time Product Risk Detection System — Team 7 final presentation" width="800" />
-</a>
-
 ### **[📥 View the Full Deck on Google Drive](https://drive.google.com/file/d/1o15FvGw0SM4sw1xtfBisP32For41GpzL/view?usp=sharing)**
 
 <sub>26 slides · Presented April 03, 2026 · Excel with Dell Program</sub>
