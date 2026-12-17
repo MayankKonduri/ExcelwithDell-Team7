@@ -87,8 +87,7 @@ python -m pip install -r requirements.txt
 ## 6. Test the Project
 
 > [!NOTE]
-> No Neon account required. You can run the core project files without setting
-> up the database.
+> This test reads from the team's Neon database, so do step 7 first.
 
 Open `Hello_World.py` and click the ▶️ play button.
 
@@ -103,12 +102,11 @@ Thank you for being responsible! :)
 If you see errors, confirm that `pip install -r requirements.txt` completed
 successfully inside the activated virtual environment.
 
-## 7. Set Up the Neon Database (optional)
+## 7. Set Up the Neon Database
 
 > [!WARNING]
-> This step is only required if you want to visualize the datasets, connect to
-> the live PostgreSQL database, or work with hosted data. You can still develop
-> locally without it.
+> The test in step 6 and the dashboard's first run both need the database. You can
+> still read and edit the code without it.
 
 1. **Create a Neon account.** Go to [neon.tech](https://neon.tech) and choose
    **Sign up with GitHub**.
@@ -118,7 +116,9 @@ successfully inside the activated virtual environment.
    project is visible, then click **Tables** and check that the datasets appear.
 
 > [!NOTE]
-> No need to create a `.env` file — one is already included in this repository.
+> Ask a teammate for the project's `.env` file and put it in the main project
+> folder. It holds the database address (`DATABASE_URL`), so keep it private and
+> never upload it to GitHub.
 
 ---
 
