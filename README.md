@@ -1,5 +1,7 @@
 # Excel with Dell — Team 7
 
+**A dashboard that reads customer reviews to spot risky products early.** It measures how customers feel, finds common complaints, gives each product a risk score, and estimates the revenue at stake. Built for the 2026 Excel with Dell case competition, using its FusionTech case study.
+
 `Python 3.11+` · `PostgreSQL (Neon)` · `VS Code` · Sponsored by Dell Technologies
 
 [View the final presentation deck](https://drive.google.com/file/d/1o15FvGw0SM4sw1xtfBisP32For41GpzL/view?usp=sharing) — 26 slides, presented April 3, 2026.
